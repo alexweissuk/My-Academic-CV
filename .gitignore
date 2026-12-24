@@ -1,0 +1,21 @@
+# LaTeX / Biber build artifacts
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.bcf
+*.run.xml
+
+# Emacs backup, auto-save, and lock files
+*~
+\#*\#
+.#*
+
+# AUCTeX / RefTeX
+auto/
+_region_.*
+*.rel

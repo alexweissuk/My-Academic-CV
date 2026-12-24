@@ -1,0 +1,132 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{titlesec}
+\usepackage[T1]{fontenc}
+\usepackage[scaled=0.92]{helvet}
+\usepackage[
+  backend=biber,
+  style=apa,
+  sorting=ydnt,
+  giveninits=true,  % Abbreviates first names (e.g., J. Doe)
+  minbibnames=1,
+  minsortnames=1,
+  maxbibnames=3,    % Caps author lists at 3 + "et al."
+  doi=false,        % Hides DOIs
+  url=false,        % Hides URLs
+  isbn=false,       % Hides ISBN/ISSN
+  eprint=false      % Hides arXiv/eprint IDs
+  ]{biblatex}
+
+  % Strip out academic clutter (pages, volume, issue, publisher, location)
+  \AtEveryBibitem{%
+    \clearfield{pages}%
+    \clearfield{volume}%
+    \clearfield{number}%
+    \clearfield{month}%
+    \clearfield{note}%
+    \clearlist{location}%
+    \clearlist{publisher}%
+  }
+
+\addbibresource{pure.bib}
+
+\renewcommand{\familydefault}{\sfdefault}
+
+\setlength{\parindent}{0pt}
+
+% Section formatting
+\titleformat{\section}{\large\bfseries}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{4pt}
+\setlist[itemize]{itemsep=2pt, topsep=4pt, parsep=0pt, partopsep=0pt, after=\vspace{6pt}}
+
+\begin{document}
+
+\begin{center}
+    {\LARGE \textbf{Alexander Weiss, Ph.D.}}\\[4pt] White Plains, NY
+    $\cdot$ \href{mailto:aweissphd@proton.me}{aweissphd@proton.me}
+    $\cdot$ +1 914 809 0386
+\end{center}
+
+\section*{Summary} Data scientist with more than 20 years of
+experience in longitudinal and latent variable modeling, machine
+learning, and other multivariate analyses. Focused on questions about
+personality, health, well-being, and their evolution across human and
+nonhuman primate populations.
+
+\section*{Core Technical Skills}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Statistical Analyses:} Linear/GLM, mixed-effects/multilevel, Bayesian hierarchical, latent variable, and growth mixture modeling, factor analysis, SEM, psychometrics
+    \item \textbf{Machine Learning:} Predictive modeling, feature engineering, cross-validation, regularized regression, model evaluation
+    \item \textbf{Tools:} R, SAS, Mplus, SPSS, Git, Emacs (ESS), LaTeX, R Markdown, Quarto, knitr, base R plot, ggplot2
+    \item \textbf{Data Types:} Longitudinal, behavioral, epidemiological, genetically informative, demographic/survey
+    \item \textbf{Communication:} Data visualization, drafting/contributing to research papers, presenting to expert and non-expert audiences, providing guidance on analyzing longitudinal data
+\end{itemize}
+
+\section*{Professional Experience}
+
+\textbf{Professor, Department of Psychology, Mercy University} \hfill \textbf{2026--present}
+\begin{itemize}[leftmargin=*]
+    \item Directed Psychology Master's program
+    \item Designed and taught learning course
+    \item Wrote R code to simulate classical conditioning
+    \item Taught graduate-level research methods and statistics
+    \item Supervised graduate practicum placements
+\end{itemize}
+
+\textbf{Independent Consultant} \hfill \textbf{2025--present}
+\begin{itemize}[leftmargin=*]
+    \item Provided modeling, data analysis, and research design support to academic and applied researchers
+    \item Developed reproducible analytic pipelines
+    \item Conducted validation and quality assurance of data and code
+    \item Translated complex analytical results into clear, actionable insights for stakeholders
+\end{itemize}
+
+\textbf{Director, Lester E. Fisher Center, Lincoln Park Zoo} \hfill \textbf{2024--2025}
+\begin{itemize}[leftmargin=*]
+    \item Led multidisciplinary center focused on behavioral analytics, welfare modeling, and longitudinal data
+    \item Oversaw data strategy, research design, and statistical modeling across multiple projects
+    \item Managed teams of scientists, analysts, and students; coordinated cross-institutional collaborations
+    \item Delivered insights that informed conservation strategy and operational decision-making
+\end{itemize}
+
+\textbf{Visiting Professor, Kyoto University} \hfill \textbf{2019--2020}
+\begin{itemize}[leftmargin=*]
+    \item Conducted research on personality, health, and well-being in chimpanzees and common marmosets
+    \item Collaborated with Japanese colleagues on longitudinal primate datasets
+    \item Coordinated collection of data on gibbons in European zoos
+    \item Provided students with advice on research projects
+\end{itemize}
+
+\textbf{Senior Lecturer / Lecturer, University of Edinburgh} \hfill \textbf{2005--2023}
+\begin{itemize}[leftmargin=*]
+    \item Conducted high-impact research using advanced statistical and machine-learning methods to model behavioral, health, and genetic outcomes
+    \item Designed and taught courses in multivariate statistics, regression modeling, R programming, and data science methods
+    \item Supervised over ten PhD students and postdocs, guiding analytic strategy, modeling decisions, and research design
+    \item Held leadership roles including Director of MSc Program and Postgraduate Advisor, contributing to curriculum design and program governance
+\end{itemize}
+
+\section*{Selected Projects \& Achievements}
+\begin{itemize}[leftmargin=*]
+    \item Awarded Faculty Development Grant (\$3,000) from Mercy University to re-analyze data on matching law
+    \item Appointed Editor-in-Chief of \textit{Journal of Methods and Measurement in the Social Sciences}
+    \item Developed models linking psychological traits to health using large datasets such as UK Biobank
+    \item Applied statistical learning theory to high-dimensional behavioral data
+    \item Led multi-year projects on lifespan, behavior, and health across species
+    \item Recognized internationally for award-winning and highly cited publications
+\end{itemize}
+
+% \section*{Selected Publications}
+
+\nocite{*}
+\printbibliography[keyword=resume,title={Selected Publications}]
+
+\section*{Education \& Training}
+\textbf{Postdoctoral Fellowship} --- National Institute on Aging (NIH)\\
+\textbf{Ph.D., Psychology (Quantitative Focus)} --- University of Arizona \\
+\textbf{M.A., Comparative Psychology} --- California State University, Long Beach \\
+\textbf{B.A., Psychology} --- California State University, Los Angeles
+
+\end{document}
